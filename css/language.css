@@ -1,0 +1,66 @@
+
+/* Add rotation animation */
+
+
+.circle-menu {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    animation: rotateCircle 10s linear infinite; 
+}
+
+.circle-menu .item {
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.circle-menu .item img {
+    width: 40px;
+    height: 40px;
+}
+
+.circle-menu .item:hover {
+    transform: scale(1.2);
+} 
+
+
+
+
+
+/* Positioning the icons in a circular pattern */
+
+
+ 
+
+.item:nth-child(1) { top: 0; left: 50%; transform: translateX(-50%); }
+.item:nth-child(2) { top: 14%; right: 14%; }
+.item:nth-child(3) { top: 50%; right: 0; transform: translateY(-50%); }
+.item:nth-child(4) { bottom: 14%; right: 14%; }
+.item:nth-child(5) { bottom: 0; left: 50%; transform: translateX(-50%); }
+.item:nth-child(6) { bottom: 14%; left: 14%; }
+.item:nth-child(7) { top: 50%; left: 0; transform: translateY(-50%); }
+.item:nth-child(8) { top: 14%; left: 14%; }
+.item:nth-child(9) { top: 0%; right: 50%; transform: translateX(50%); }
+
+
+@keyframes rotateCircle {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+} 
+
+
+
+
+/* Add keyframe animation for rotation */
